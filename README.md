@@ -5,6 +5,7 @@ Installable AI-agent workflows for plumbers, HVAC companies, electricians, clean
 ## Included skills
 
 - `service-business-context` — creates a grounded company and customer profile.
+- `service-business-deep-dive` — rigorously interviews the owner and creates a detailed operating brief.
 - `service-business-pdf` — creates employee and customer documents, with PDF delivery when supported.
 - `service-business-graphics` — creates truthful, platform-specific campaign graphics or creative briefs.
 - `service-business-training` — creates employee training, role-plays, assessments, and field checklists.
@@ -15,19 +16,20 @@ Installable AI-agent workflows for plumbers, HVAC companies, electricians, clean
 
 Paste this into a Codex conversation that has the built-in skill installer:
 
-> Use the skill installer to review and install every skill from `https://github.com/KevinZWong/service-business-toolkit`. Install the six folders under `skills/`, report exactly which skills were installed, and tell me when they will become available. Do not install anything outside those skill folders.
+> Use the skill installer to review and install every skill from `https://github.com/KevinZWong/service-business-toolkit`. Install the seven folders under `skills/`, report exactly which skills were installed, and tell me when they will become available. Do not install anything outside those skill folders.
 
 Installed skills are normally available on the next turn. In ChatGPT, type `@` to select an enabled skill. In Codex, type `$` to mention one.
 
 ## Direct installation
 
-The OpenAI skill installer's GitHub workflow can install all six folders from this repository. Users can also install individual skill folders.
+The OpenAI skill installer's GitHub workflow can install all seven folders from this repository. Users can also install individual skill folders.
 
 GitHub distribution is best suited to Codex and local skill-capable clients. ChatGPT web and mobile users may need this repository approved as a public plugin, or enabled by their workspace administrator.
 
 ## Example requests
 
 - `Build a reusable business context for my residential plumbing company.`
+- `Grill me about my business until you can explain how it really operates.`
 - `Create a customer warranty packet for a replacement HVAC system.`
 - `Design a spring tune-up campaign for Facebook and Google Business Profile.`
 - `Create technician training on protecting the customer's home and explaining options.`

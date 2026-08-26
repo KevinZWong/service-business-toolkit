@@ -1,0 +1,4 @@
+interface:
+  display_name: "Service Business Deep Dive"
+  short_description: "A rigorous interview about how your business works"
+  default_prompt: "Use $service-business-deep-dive to interview me until you understand how my service business really operates."
