@@ -17,6 +17,8 @@
     "developerName": "Kevin Wong",
     "category": "Productivity",
     "capabilities": ["Interactive", "Write"],
-    "defaultPrompt": "Help me improve my service business using the most relevant workflow in this toolkit."
+    "defaultPrompt": "Help me improve my service business using the most relevant workflow in this toolkit.",
+    "composerIcon": "./assets/icon.png",
+    "logo": "./assets/logo.png"
   }
 }
