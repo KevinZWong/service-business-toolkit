@@ -1,0 +1,4 @@
+interface:
+  display_name: "Service Business PDF"
+  short_description: "Create polished service-business documents and PDFs"
+  default_prompt: "Create a professional customer or employee document for my service business."

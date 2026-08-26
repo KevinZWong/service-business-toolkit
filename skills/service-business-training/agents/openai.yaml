@@ -1,0 +1,4 @@
+interface:
+  display_name: "Service Business Training"
+  short_description: "Build practical training for technicians and office teams"
+  default_prompt: "Create an employee training program for my home-service company."

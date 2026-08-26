@@ -1,0 +1,22 @@
+{
+  "name": "service-business-toolkit",
+  "version": "0.1.0",
+  "description": "Reusable workflows for home-service operations, customer documents, training, competitor research, and marketing creative.",
+  "author": {
+    "name": "Kevin Wong",
+    "url": "https://github.com/KevinZWong"
+  },
+  "homepage": "https://github.com/KevinZWong/service-business-toolkit",
+  "repository": "https://github.com/KevinZWong/service-business-toolkit",
+  "license": "MIT",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Service Business Toolkit",
+    "shortDescription": "Practical workflows for home-service owners",
+    "longDescription": "Create grounded company context, professional customer and employee documents, promotional graphics, employee training, public competitor research, and seasonal advertising concepts for home-service businesses.",
+    "developerName": "Kevin Wong",
+    "category": "Productivity",
+    "capabilities": ["Interactive", "Write"],
+    "defaultPrompt": "Help me improve my service business using the most relevant workflow in this toolkit."
+  }
+}

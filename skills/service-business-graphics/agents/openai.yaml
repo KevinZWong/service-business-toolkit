@@ -1,0 +1,4 @@
+interface:
+  display_name: "Service Business Graphics"
+  short_description: "Design truthful, platform-ready service promotions"
+  default_prompt: "Create a multi-platform promotional campaign for my service business."
