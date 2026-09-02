@@ -1,9 +1,9 @@
 ---
-name: service-business-competitor-research
+name: competitor-check
 description: Research home-service competitors and public customer-review themes. Use for local market scans, service and offer comparisons, warranty or financing comparisons, positioning analysis, and evidence-backed opportunity identification.
 ---
 
-# Service Business Competitor Research
+# Competitor Check
 
 Perform current, read-only research from public sources. Do not log in, submit forms, bypass access controls, or collect private information.
 

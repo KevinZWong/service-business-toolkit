@@ -1,9 +1,9 @@
 ---
-name: service-business-graphics
+name: promo-graphics
 description: Design platform-specific promotional graphics and creative briefs for a home-service business. Use for social ads, Google Business Profile graphics, website banners, email headers, referral campaigns, hiring ads, maintenance-plan promotions, and print concepts.
 ---
 
-# Service Business Graphics
+# Promo Graphics
 
 Create campaign assets that remain readable, truthful, and consistent across placements.
 

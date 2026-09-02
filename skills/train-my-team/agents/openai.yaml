@@ -1,0 +1,4 @@
+interface:
+  display_name: "Train My Team"
+  short_description: "Practical training for technicians and office teams"
+  default_prompt: "Create an employee training program for my home-service company."

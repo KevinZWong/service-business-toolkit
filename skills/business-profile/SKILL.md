@@ -1,9 +1,9 @@
 ---
-name: service-business-context
+name: business-profile
 description: Build or update reusable company context for a home-service business. Use before marketing, sales, operations, training, document, or research work when the company, customers, services, positioning, proof, voice, or goals are missing or inconsistent.
 ---
 
-# Service Business Context
+# Business Profile
 
 Create a concise source of truth that other work can rely on. Support plumbing, HVAC, electrical, cleaning, roofing, landscaping, restoration, pest control, and similar field-service businesses.
 
@@ -29,7 +29,7 @@ Push for the exact language customers use in calls and reviews. Preserve it as q
 
 ## Output
 
-Return a `Service Business Context` with these sections:
+Return a `Business Profile` with these sections:
 
 1. Company overview
 2. Target customers and jobs to be done

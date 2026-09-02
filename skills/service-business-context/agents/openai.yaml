@@ -1,4 +1,0 @@
-interface:
-  display_name: "Service Business Context"
-  short_description: "Capture your company, customers, proof, and voice"
-  default_prompt: "Build a reusable business context for my home-service company."

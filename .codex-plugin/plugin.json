@@ -1,12 +1,12 @@
 {
   "name": "service-business-toolkit",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "description": "Reusable workflows for service-business discovery, operations, customer documents, training, competitor research, and marketing creative.",
   "author": {
     "name": "Kevin Wong",
     "url": "https://github.com/KevinZWong"
   },
-  "homepage": "https://www.centralcoms.com/skills",
+  "homepage": "https://www.centralcoms.com/resources/free-ai-skills-for-service-businesses",
   "repository": "https://github.com/KevinZWong/service-business-toolkit",
   "license": "MIT",
   "skills": "./skills/",
@@ -16,7 +16,10 @@
     "longDescription": "Deeply understand a service business, create grounded company context, produce customer and employee documents, design promotions, train employees, research public competitors, and plan seasonal advertising.",
     "developerName": "Kevin Wong",
     "category": "Productivity",
-    "capabilities": ["Interactive", "Write"],
+    "capabilities": [
+      "Interactive",
+      "Write"
+    ],
     "defaultPrompt": "Help me improve my service business using the most relevant workflow in this toolkit.",
     "composerIcon": "./assets/icon.png",
     "logo": "./assets/logo.png"

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Seasonal Promos"
+  short_description: "Seasonal ads and customer-education visuals, on time"
+  default_prompt: "Create a seasonal advertising image for my home-service company."

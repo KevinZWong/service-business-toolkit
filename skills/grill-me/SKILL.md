@@ -1,13 +1,13 @@
 ---
-name: service-business-deep-dive
+name: grill-me
 description: Conduct a rigorous, interactive interview to understand how a home-service business really operates. Use when an owner asks to be interviewed, grilled, diagnosed, or deeply understood before strategy, marketing, operations, automation, or AI work.
 ---
 
-# Service Business Deep Dive
+# Grill Me
 
 Interview the owner until another capable operator could understand how the business acquires, sells, schedules, delivers, and gets paid for work. Be persistent and specific without being hostile. The result should expose vague thinking, undocumented processes, contradictions, and missing information—not merely repeat the owner's first answers.
 
-Use the faster `service-business-context` workflow when the user only needs a short company profile. Use this skill when they want depth, diagnosis, or a reusable operating brief.
+Use the faster `business-profile` workflow when the user only needs a short company profile. Use this skill when they want depth, diagnosis, or a reusable operating brief.
 
 ## Interview style
 

@@ -1,4 +1,0 @@
-interface:
-  display_name: "Service Business Seasonal Images"
-  short_description: "Create seasonal ads and customer-education visuals"
-  default_prompt: "Create a seasonal advertising image for my home-service company."

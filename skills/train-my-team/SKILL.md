@@ -1,9 +1,9 @@
 ---
-name: service-business-training
+name: train-my-team
 description: Create employee training for a home-service business. Use for orientation, toolbox talks, customer-service training, sales and estimate coaching, dispatch training, technician onboarding, maintenance-plan training, equipment education, and supervisor development.
 ---
 
-# Service Business Training
+# Train My Team
 
 Turn approved company procedures into training employees can apply on the next call or job.
 

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Business Profile"
+  short_description: "A one-page profile of your company the other skills reuse"
+  default_prompt: "Build a reusable business profile for my home-service company."

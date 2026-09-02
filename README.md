@@ -4,13 +4,13 @@ Installable AI-agent workflows for plumbers, HVAC companies, electricians, clean
 
 ## Included skills
 
-- `service-business-context` — creates a grounded company and customer profile.
-- `service-business-deep-dive` — rigorously interviews the owner and creates a detailed operating brief.
-- `service-business-pdf` — creates employee and customer documents, with PDF delivery when supported.
-- `service-business-graphics` — creates truthful, platform-specific campaign graphics or creative briefs.
-- `service-business-training` — creates employee training, role-plays, assessments, and field checklists.
-- `service-business-competitor-research` — compares public competitor information and review themes.
-- `service-business-seasonal-images` — creates seasonal advertising and educational-image concepts.
+- `grill-me` — interviews you until it understands how your business really operates, and writes the operating brief.
+- `business-profile` — creates a grounded one-page company and customer profile the other skills reuse.
+- `handbooks` — creates employee and customer documents, with PDF delivery when supported.
+- `promo-graphics` — creates truthful, platform-specific campaign graphics or creative briefs.
+- `train-my-team` — creates employee training, role-plays, assessments, and field checklists.
+- `competitor-check` — compares public competitor information and review themes.
+- `seasonal-promos` — creates seasonal advertising and educational-image concepts.
 
 ## Install with an AI assistant
 

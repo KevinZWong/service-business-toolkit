@@ -1,0 +1,4 @@
+interface:
+  display_name: "Grill Me"
+  short_description: "A rigorous interview about how your business really runs"
+  default_prompt: "Use $grill-me to interview me until you understand how my service business really operates."

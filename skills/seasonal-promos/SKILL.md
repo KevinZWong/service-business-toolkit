@@ -1,9 +1,9 @@
 ---
-name: service-business-seasonal-images
+name: seasonal-promos
 description: Create or brief seasonal and educational marketing images for a home-service business. Use for tune-up campaigns, weather preparation, safety inspections, maintenance plans, referrals, hiring, and customer education.
 ---
 
-# Service Business Seasonal Images
+# Seasonal Promos
 
 Create original raster-style marketing visuals when image generation is available. Otherwise return a production-ready image prompt and layout brief.
 

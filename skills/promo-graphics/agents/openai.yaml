@@ -1,0 +1,4 @@
+interface:
+  display_name: "Promo Graphics"
+  short_description: "Ads, social posts, and banners sized for each platform"
+  default_prompt: "Create a multi-platform promotional campaign for my service business."

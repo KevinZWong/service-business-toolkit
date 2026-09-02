@@ -1,9 +1,9 @@
 ---
-name: service-business-pdf
+name: handbooks
 description: Create polished employee and customer documents for a home-service business, with PDF or editable-file delivery when supported. Use for handbooks, warranty packets, safety manuals, welcome packets, maintenance guides, service-plan brochures, checklists, policies, and price books.
 ---
 
-# Service Business Pdf
+# Handbooks
 
 Turn rough notes and company policies into a finished, scannable business document. Use available document or PDF capabilities when present; do not assume a separate renderer is installed.
 

@@ -1,4 +1,4 @@
 interface:
-  display_name: "Service Business Competitor Research"
+  display_name: "Competitor Check"
   short_description: "Compare local competitors using current public evidence"
   default_prompt: "Research my local service-business competitors and identify grounded opportunities."
